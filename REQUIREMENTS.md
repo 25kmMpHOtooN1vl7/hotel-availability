@@ -1,6 +1,8 @@
 # Hotel Availability API
 
-> You have about **30 minutes**. Focus on **Required** first. Think aloud and ask questions. You may use Express, Prisma, or MDN docs.
+> You have about **30 minutes**. Focus on **Required** first — you do **not** need to finish everything. We care most about your **thinking process**: talk through your approach, tradeoffs, and questions as you work.
+>
+> **Docs & lookup:** Express, Prisma, Node, MDN, and Google are fine for **syntax, APIs, and library usage** (e.g. route params, Prisma queries, date parsing). Please do **not** search for full solutions or step-by-step guides for this exercise.
 
 ## Context
 
