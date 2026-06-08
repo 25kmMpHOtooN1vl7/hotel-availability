@@ -35,7 +35,10 @@ async function waitForPostgres(): Promise<void> {
     }
   }
 
-  throw new Error(`Timed out after ${timeoutMs / 1000}s waiting for Postgres at ${host}:${port}`)
+  throw new Error(
+    `Timed out after ${timeoutMs / 1000}s waiting for Postgres at ${host}:${port}. ` +
+      "In CodeSandbox: Restart branch once, then run the Start Postgres task, then DB Setup (retry).",
+  )
 }
 
 waitForPostgres()

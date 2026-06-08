@@ -4,6 +4,6 @@ services:
     ports:
       - "5432:5432"
     environment:
-      POSTGRES_USER: interview
-      POSTGRES_PASSWORD: interview
+      POSTGRES_USER: hotel
+      POSTGRES_PASSWORD: hotel
       POSTGRES_DB: hotel_availability
