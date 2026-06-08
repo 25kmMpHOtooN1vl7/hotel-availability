@@ -1,0 +1,23 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Hotel {
+  id         String    @id @default(uuid())
+  name       String
+  totalRooms Int
+  bookings   Booking[]
+}
+
+model Booking {
+  id       String   @id @default(uuid())
+  hotelId  String
+  hotel    Hotel    @relation(fields: [hotelId], references: [id])
+  checkIn  DateTime @db.Date
+  checkOut DateTime @db.Date
+}
